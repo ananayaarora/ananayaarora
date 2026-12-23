@@ -12,25 +12,9 @@ I build AI and computer vision applications in Python and C++.
 
 ## 🚀 Projects
 - [AI Recruitment Guardian](https://github.com/ananayaarora/AI-Recruitment-Guardian): explainable fake job detection (team project)
-- [Face Attendance System](https://github.com/ananayaarora/face-attendance-system): InsightFace, OpenCV, Flask
+- [Face Attendance System](https://github.com/ananayaarora/face-attendance-system): InsightFace, OpenCV, Flask ([demo video](https://www.youtube.com/watch?v=fdYsPzxhZwk))
 - [FilterFeel](https://github.com/ananayaarora/filterfeel-ai-editor): AI mood-based photo editor ([live demo](https://filterfeel-ai-edito-cajxjnwc4xcxmhfbwg5ksu.streamlit.app/))
-
-
-
-### 🌈 FilterFeel – AI Mood-Based Photo Editor  
-
-**Capstone Project | Generative AI Internship**
-An AI-powered photo editor that analyzes image mood and applies context-aware visual filters.
-**Tech Stack:** Python, Streamlit, OpenAI GPT-4o, OpenCV, Prompt Engineering  
-**Key Highlights:**
-- Integrated OpenAI GPT-4o for intelligent mood analysis  
-- Built a responsive Streamlit UI for image upload & visualization  
-- Implemented offline fallback logic for reliability  
-- Applied prompt engineering to improve AI response accuracy  
-🔗 **GitHub Repo:**  
-https://github.com/ananayaarora/filterfeel-ai-editor  
-🌐 **Live Demo:**  
-https://filterfeel-ai-edito-cajxjnwc4xcxmhfbwg5ksu.streamlit.app/
+- [Placement Prediction System](https://github.com/ananayaarora/engineering-placement-prediction-system): Scikit-learn, Streamlit ([live demo](https://ai-recruitment-guardian.onrender.com/))
 
 ---
 
@@ -38,6 +22,14 @@ https://filterfeel-ai-edito-cajxjnwc4xcxmhfbwg5ksu.streamlit.app/
 
 **Programming Languages**  
 Python, C++, SQL, JavaScript, HTML, CSS, Java 
+
+**CS Fundamentals**
+DSA, Algorithm Design & Analysis, OOP, DBMS, Operating Systems, 
+Software Engineering, Cloud Computing, DevOps
+
+**Coursework**
+AI, Machine Learning, Data Science, Web Application Development, Java, 
+Social Network Mining, Competitive Programming
 
 **Machine Learning & AI**  
 Supervised Learning, Model Training, Evaluation, Feature Engineering  
@@ -50,11 +42,11 @@ PyTorch, TensorFlow, Scikit-learn, OpenCV, YOLO, RT-DETR
 Prompt Engineering, OpenAI API, LangChain (Beginner), Hugging Face  
 
 **Web & Tools**  
-React.js, Node.js, Streamlit, MongoDB  
+React.js, Node.js, Streamlit, Flask, MySQL
 Git, GitHub, Docker, Kubernetes, Linux  
 
 **Data Structures & Algorithms**  
-Arrays, Linked List, Stack, Queue, Trees, Graphs, BFS, DFS  
+Arrays, Linked List, Stack, Queue, Trees, Graphs, BFS, DFS, Strings, Tries
 
 ---
 
