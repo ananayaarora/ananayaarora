@@ -15,6 +15,7 @@ I build AI and computer vision applications in Python and C++.
 - [Face Attendance System](https://github.com/ananayaarora/face-attendance-system): InsightFace, OpenCV, Flask ([demo video](https://www.youtube.com/watch?v=fdYsPzxhZwk))
 - [FilterFeel](https://github.com/ananayaarora/filterfeel-ai-editor): AI mood-based photo editor ([live demo](https://filterfeel-ai-edito-cajxjnwc4xcxmhfbwg5ksu.streamlit.app/))
 - [Placement Prediction System](https://github.com/ananayaarora/engineering-placement-prediction-system): Scikit-learn, Streamlit ([live demo](https://ai-recruitment-guardian.onrender.com/))
+- [Maze Solver]((https://github.com/ananayaarora/MazeSolver)): BFS shortest path in C++ with Pygame visualization
 
 ---
 
