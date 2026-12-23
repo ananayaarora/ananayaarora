@@ -10,9 +10,6 @@ I build AI and computer vision applications in Python and C++.
 
 ---
 
-## 🚀 Featured Project
-
-
 ## 🚀 Projects
 - [AI Recruitment Guardian](https://github.com/ananayaarora/AI-Recruitment-Guardian): explainable fake job detection (team project)
 - [Face Attendance System](https://github.com/ananayaarora/face-attendance-system): InsightFace, OpenCV, Flask
